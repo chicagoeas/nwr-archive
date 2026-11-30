@@ -104,6 +104,14 @@
     "longitude": -121.8947
   },
   {
+    "callsign": "KIH31",
+    "info": "Listen",
+    "stream_url": "https://wxr.gwes-cdn.net/KIH31",
+    "location": "San Luis Obispo, CA",
+    "latitude": 35.3607,
+    "longitude": -120.6569
+  },
+  {
     "callsign": "WXM66",
     "info": "Listen",
     "stream_url": "https://wxradio.org/CA-Victorville-WXM66",
