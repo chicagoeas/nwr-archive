@@ -1016,6 +1016,22 @@
     "longitude": -80.98022
   },
   {
+    "callsign": "WNG631",
+    "info": "Listen",
+    "stream_url": "https://wxr.gwes-cdn.net/WNG631",
+    "location": "Lafayette, TN",
+    "latitude": 36.37807,
+    "longitude": -85.94971
+  },
+  {
+    "callsign": "WWF84",
+    "info": "Listen",
+    "stream_url": "https://wxr.gwes-cdn.net/WWF84",
+    "location": "Lawrenceburg, TN",
+    "latitude": 35.458688,
+    "longitude": -87.128062
+  },
+  {
     "callsign": "WXK49",
     "info": "Listen",
     "stream_url": "https://wxradio.org/TN-Memphis-WXK49",
@@ -1038,6 +1054,14 @@
     "location": "Shelbyville, TN",
     "latitude": 35.4834,
     "longitude": -86.4603
+  },
+  {
+    "callsign": "WNG629",
+    "info": "Listen",
+    "stream_url": "https://wxr.gwes-cdn.net/WNG629",
+    "location": "Spencer, TN",
+    "latitude": 36.038528,
+    "longitude": -88.273666
   },
   {
     "callsign": "WXK38",
