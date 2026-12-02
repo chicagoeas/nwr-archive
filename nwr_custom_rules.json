@@ -68,7 +68,7 @@
         "wfo_codes_any": ["FGZ"]
       },
       "preferred_transmitter": "WWG41",
-      "fallback_transmitters": ["WWG42"],
+      "fallback_transmitters": [],
       "fallback_only_if_preferred_status": "Offline"
     },
     {
@@ -78,7 +78,7 @@
         "wfo_codes_any": ["PSR"]
       },
       "preferred_transmitter": "WWG42",
-      "fallback_transmitters": ["WWG41"],
+      "fallback_transmitters": [],
       "fallback_only_if_preferred_status": "Offline"
     },
     {
