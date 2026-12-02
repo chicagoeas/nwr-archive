@@ -296,6 +296,14 @@
     "longitude": -96.4003
   },
   {
+    "callsign": "KZZ65",
+    "info": "Listen",
+    "stream_url": "https://wxradio.org/IL-Bloomington-KZZ65",
+    "location": "Bloomington, IL",
+    "latitude": 40.48051,
+    "longitude": -89.03372
+  },
+  {
     "callsign": "WXJ76",
     "info": "Listen",
     "stream_url": "https://wxradio.org/IL-Champaign-WXJ76",
