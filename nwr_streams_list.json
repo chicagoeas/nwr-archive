@@ -1032,6 +1032,14 @@
     "longitude": -80.98022
   },
   {
+    "callsign": "WXN74",
+    "info": "Listen",
+    "stream_url": "https://wxr.gwes-cdn.net/WXN74",
+    "location": "Hickman, TN",
+    "latitude": 36.143896,
+    "longitude": -85.940562
+  },
+  {
     "callsign": "WNG631",
     "info": "Listen",
     "stream_url": "https://wxr.gwes-cdn.net/WNG631",
