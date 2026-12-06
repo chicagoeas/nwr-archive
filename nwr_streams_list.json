@@ -216,6 +216,14 @@
     "longitude": -82.4572
   },
   {
+    "callsign": "KEC50",
+    "info": "Listen",
+    "stream_url": "https://wxradio.org/FL-WestPalmBeach-KEC50",
+    "location": "West Palm Beach, FL",
+    "latitude": 26.760335,
+    "longitude": -80.073643
+  },
+  {
     "callsign": "WXK56",
     "info": "Listen",
     "stream_url": "https://wxradio.org/GA-Athens-WXK56",
