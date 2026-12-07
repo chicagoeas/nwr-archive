@@ -1034,7 +1034,7 @@
   {
     "callsign": "WXN74",
     "info": "Listen",
-    "stream_url": "https://wxr.gwes-cdn.net/WXN74",
+    "stream_url": "https://radio.weatherusa.net/NWR/WXK63.mp3",
     "location": "Hickman, TN",
     "latitude": 36.143896,
     "longitude": -85.940562
@@ -1074,7 +1074,7 @@
   {
     "callsign": "WXK63",
     "info": "Listen",
-    "stream_url": "https://radio.weatherusa.net/NWR/WXK63.mp3",
+    "stream_url": "https://this-is-a-placeholder-link-as-this-transmitter-is-out-of-service",
     "location": "Shelbyville, TN",
     "latitude": 35.4834,
     "longitude": -86.4603
