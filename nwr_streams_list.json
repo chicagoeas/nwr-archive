@@ -624,6 +624,14 @@
     "longitude": -95.0586
   },
   {
+    "callsign": "KIH53",
+    "info": "Listen",
+    "stream_url": "https://wxradio.org/MS-Booneville-KIH53",
+    "location": "Booneville, MS",
+    "latitude": 34.64045,
+    "longitude": -88.84397
+  },
+  {
     "callsign": "WXJ61",
     "info": "Listen",
     "stream_url": "https://wxr.gwes-cdn.net/WXJ61",
