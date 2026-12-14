@@ -328,6 +328,14 @@
     "longitude": -87.635922
   },
   {
+    "callsign": "WNG536",
+    "info": "Listen",
+    "stream_url": "https://wxr.gwes-cdn.net/WNG536",
+    "location": "DeKalb, IL",
+    "latitude": 41.92961,
+    "longitude": -88.75013
+  },
+  {
     "callsign": "KZZ55",
     "info": "Listen",
     "stream_url": "https://radio.weatherusa.net/NWR/KZZ55.mp3",
