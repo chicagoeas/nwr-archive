@@ -976,6 +976,14 @@
     "longitude": -95.9928
   },
   {
+    "callsign": "KIG98",
+    "info": "Listen",
+    "stream_url": "https://wxradio.org/OR-Portland-KIG98",
+    "location": "Portland, OR",
+    "latitude": 45.131476,
+    "longitude": -122.296758
+  },
+  {
     "callsign": "WXL39",
     "info": "Listen",
     "stream_url": "https://wxr.gwes-cdn.net/WXL39",
