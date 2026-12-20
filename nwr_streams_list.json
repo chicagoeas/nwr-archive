@@ -203,6 +203,7 @@
     "callsign": "KIH24",
     "info": "Listen",
     "stream_url": "https://wxradio.org/FL-Tallahassee-KIH24",
+    "stream_alt1": "https://wxradio.org/FL-Tallahassee-KIH24-alt",
     "location": "Tallahassee, FL",
     "latitude": 30.4383,
     "longitude": -84.2807
@@ -507,6 +508,7 @@
     "callsign": "WXM42",
     "info": "Listen",
     "stream_url": "https://wxradio.org/MD-Hagerstown-WXM42",
+    "stream_alt1": "https://noaa-manassas-radio.from-va.com/Hagerstown.mp3",
     "location": "Hagerstown, MD",
     "latitude": 39.6418,
     "longitude": -77.72
@@ -547,6 +549,7 @@
     "callsign": "WWF36",
     "info": "Listen",
     "stream_url": "https://wxradio.org/MI-Hesperia-WWF36",
+    "stream_alt1": "https://wxradio.org/MI-Hesperia-WWF36-alt1",
     "location": "Hesperia, MI",
     "latitude": 43.5681,
     "longitude": -86.0381
@@ -571,6 +574,7 @@
     "callsign": "KZZ33",
     "info": "Listen",
     "stream_url": "https://wxradio.org/MI-MountPleasant-KZZ33",
+    "stream_alt1": "https://wxradio.org/MI-MountPleasant-KZZ33-alt2",
     "location": "Mount Pleasant, MI",
     "latitude": 43.5978,
     "longitude": -84.7675
@@ -683,6 +687,7 @@
     "callsign": "WXL78",
     "info": "Listen",
     "stream_url": "https://wxradio.org/ND-Bismarck-WXL78",
+    "stream_alt1": "https://broadcast.bismarckweather.net/ND-Bismarck-WXL78",
     "location": "Bismarck, ND",
     "latitude": 46.8083,
     "longitude": -100.7837
@@ -723,6 +728,7 @@
     "callsign": "KIH61",
     "info": "Listen",
     "stream_url": "https://wxradio.org/NE-Omaha-KIH61",
+    "stream_alt1": "https://wxradio.org/NE-Omaha-KIH61-A",
     "location": "Omaha, NE",
     "latitude": 41.2565,
     "longitude": -95.9345
@@ -795,6 +801,8 @@
     "callsign": "KWO35",
     "info": "Listen",
     "stream_url": "https://wxr.gwes-cdn.net/KWO35",
+    "stream_alt1": "https://wxradio.org/NY-NewYorkCity-KWO35",
+    "stream_alt2": "https://wxradio.org/NY-NewYorkCity-KWO35-alt1",
     "location": "New York City, NY",
     "latitude": 40.7128,
     "longitude": -74.006
@@ -811,6 +819,7 @@
     "callsign": "WXL31",
     "info": "Listen",
     "stream_url": "https://wxradio.org/NY-Syracuse-WXL31",
+    "stream_alt1": "https://wxradio.org/NY-Syracuse-WXL31-alt1",
     "location": "Syracuse, NY",
     "latitude": 43.0481,
     "longitude": -76.1474
@@ -875,6 +884,7 @@
     "callsign": "KIG86",
     "info": "Listen",
     "stream_url": "https://wxr.gwes-cdn.net/KIG86",
+    "stream_alt1": "https://wxradio.org/OH-Columbus-KIG86",
     "location": "Columbus, OH",
     "latitude": 39.9612,
     "longitude": -83.0007
@@ -899,6 +909,7 @@
     "callsign": "WXJ93",
     "info": "Listen",
     "stream_url": "https://wxr.gwes-cdn.net/WXJ93",
+    "stream_alt1": "https://wxradio.org/OH-Lima-WXJ93",
     "location": "Lima, OH",
     "latitude": 40.739978,
     "longitude": -84.104977
@@ -1163,6 +1174,7 @@
     "callsign": "KEC56",
     "info": "Listen",
     "stream_url": "https://wxradio.org/TX-Dallas-KEC56",
+    "stream_alt1": "https://wxradio.org/TX-Dallas-KEC56-alt1",
     "location": "Dallas, TX",
     "latitude": 32.7767,
     "longitude": -96.797
@@ -1187,6 +1199,7 @@
     "callsign": "KGG68",
     "info": "Listen",
     "stream_url": "https://wxradio.org/TX-Tomball-KGG68",
+    "stream_alt1": "https://wxradio.org/TX-Tomball-KGG68-alt1",
     "location": "Tomball, TX",
     "latitude": 30.0972,
     "longitude": -95.6161
@@ -1211,6 +1224,8 @@
     "callsign": "WXK36",
     "info": "Listen",
     "stream_url": "https://wxradio.org/TX-Tyler-WXK36",
+    "stream_alt1": "https://wxradio.org/TX-Tyler-WXK36-alt1",
+    "stream_alt2": "https://wxradio.org/TX-Tyler-WXK36-alt2",
     "location": "Tyler, TX",
     "latitude": 32.35131,
     "longitude": -95.30103
@@ -1291,6 +1306,7 @@
     "callsign": "KEC60",
     "info": "Listen",
     "stream_url": "https://wxradio.org/WI-Milwaukee-KEC60",
+    "stream_alt1": "https://wxradio.org/WI-Milwaukee-KEC60-alt1",
     "location": "Milwaukee, WI",
     "latitude": 43.038638,
     "longitude": -87.909108
@@ -1298,7 +1314,8 @@
   {
     "callsign": "WXJ88",
     "info": "Listen",
-    "stream_url": "https://radio.weatherusa.net/NWR/WXJ88.mp3",
+    "stream_url": "https://wxradio.org/WI-Menomonie-WXJ88",
+    "stream_alt1": "https://wxradio.org/WI-Menomonie-WXJ88-alt1",
     "location": "Menomonie, WI",
     "latitude": 44.8755,
     "longitude": -91.9193
