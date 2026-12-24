@@ -1077,7 +1077,7 @@
   {
     "callsign": "WXN74",
     "info": "Listen",
-    "stream_url": "https://wxradio.org/TN-Hickman-WXN74",
+    "stream_url": "https://wxr.gwes-cdn.net/WXN74-Alt",
     "location": "Hickman, TN",
     "latitude": 36.143896,
     "longitude": -85.940562
@@ -1109,7 +1109,7 @@
   {
     "callsign": "KIG79",
     "info": "Listen",
-    "stream_url": "https://wxradio.org/TN-Nashville-KIG79",
+    "stream_url": "https://wxr.gwes-cdn.net/KIG79-Alt",
     "location": "Nashville, TN",
     "latitude": 36.1606,
     "longitude": -86.7741
@@ -1117,7 +1117,7 @@
   {
     "callsign": "WXK63",
     "info": "Listen",
-    "stream_url": "https://this-is-a-placeholder-link-as-this-transmitter-is-out-of-service",
+    "stream_url": "https://wxr.gwes-cdn.net/WXK63",
     "location": "Shelbyville, TN",
     "latitude": 35.4834,
     "longitude": -86.4603
