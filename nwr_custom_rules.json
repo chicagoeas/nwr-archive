@@ -8,6 +8,14 @@
       "transmitters": ["WNG659"],
       "allowed_wfo_codes": ["HNX"],
       "include_spc_watches": true
+    },
+    {
+      "_comment": "N/A",
+      "name": "NWS Upton transmitters only tone-alert for NWS Upton alerts.",
+      "enabled": true,
+      "transmitters": ["KWO35"],
+      "allowed_wfo_codes": ["OKX"],
+      "include_spc_watches": true
     }
   ],
   "tone_exclusions": [
