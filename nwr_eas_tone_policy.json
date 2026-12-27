@@ -655,11 +655,8 @@
       "BZW"
     ],
     "HNX": [
-      "AVA",
       "AVW",
       "FLW",
-      "FLA",
-      "FFA",
       "SQW",
       "BZW"
     ],
@@ -1209,8 +1206,6 @@
     ],
     "REV": [
       "FLW",
-      "FLA",
-      "FFA",
       "SQW",
       "BZW"
     ],
