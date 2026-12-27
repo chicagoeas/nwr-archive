@@ -164,6 +164,16 @@
       "fallback_only_if_preferred_status": "Offline"
     },
     {
+      "name": "Prefer Coastal Transmitter to Inland Transmitter for Coastal Alerts",
+      "match": {
+        "same_codes_any": ["025017", "025021"],
+        "wfo_codes_any": ["BOX"]
+      },
+      "preferred_transmitter": "KHB35",
+      "fallback_transmitters": ["WXL93"],
+      "fallback_only_if_preferred_status": "Offline"
+    },
+    {
       "name": "Prefer MN/St. Paul Transmitter over Clearwater",
       "match": {
         "same_codes_any": [
