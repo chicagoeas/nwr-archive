@@ -11,6 +11,14 @@
     },
     {
       "_comment": "N/A",
+      "name": "NWS Reno transmitters only tone-alert for NWS Reno alerts.",
+      "enabled": true,
+      "transmitters": ["WXK58"],
+      "allowed_wfo_codes": ["REV"],
+      "include_spc_watches": true
+    },
+    {
+      "_comment": "N/A",
       "name": "NWS Upton transmitters only tone-alert for NWS Upton alerts.",
       "enabled": true,
       "transmitters": ["KWO35"],
