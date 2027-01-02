@@ -11,6 +11,14 @@
     },
     {
       "_comment": "N/A",
+      "name": "NWS San Diego transmitters only tone-alert for NWS San Diego alerts.",
+      "enabled": true,
+      "transmitters": ["WXM66"],
+      "allowed_wfo_codes": ["SGX"],
+      "include_spc_watches": true
+    },
+    {
+      "_comment": "N/A",
       "name": "NWS Reno transmitters only tone-alert for NWS Reno alerts.",
       "enabled": true,
       "transmitters": ["WXK58"],
